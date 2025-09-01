@@ -1,0 +1,26 @@
+
+body {
+    height: 99vh;
+    background-image: linear-gradient(to top, rgba(122, 48, 112, 0.76), rgb(36, 89, 138));
+}
+
+img {
+    display: block;
+    margin: auto;
+    border-radius: 100%;
+}
+h1 {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 10px;
+    margin: auto;
+}
+h2{
+    text-align: center;
+}
+p {
+    text-align: center;
+}
+footer{
+    text-align: center;
+}
